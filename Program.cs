@@ -61,6 +61,6 @@ class Calculator
             }
         }
         Console.WriteLine("Thanks for using the calculator!:>");
-        //FINAL
+        //FINAL OUTPUT
     }
 }
