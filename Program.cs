@@ -44,8 +44,6 @@ class Calculator
                     result = a - b;
                     break;
                 case "*":
-                case "x":
-                case "X":
                     result = a * b;
                     break;
                 case "/":
@@ -63,6 +61,6 @@ class Calculator
             }
         }
         Console.WriteLine("Thanks for using the calculator!:>");
-        //this is me trying to have a second commit and push
+        //FINAL
     }
 }
